@@ -1,926 +1,475 @@
 <!doctype html>
-<html lang="en">
+<html lang="uz">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bilimlab</title>
-    <link rel="stylesheet" href="../css/style.css" />
-
+    <title>Narxlar | Bilimlab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Sora:wght@800&display=swap"
+      rel="stylesheet"
+    />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Schoolbell&family=Skranji:wght@400;700&family=Sora:wght@100..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Ultra&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
-      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-      integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Schoolbell&family=Skranji:wght@400;700&family=Sora:wght@100..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Ultra&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="../css/style.css" />
   </head>
   <body>
-    <div class="load">
-      <div class="loading-wave">
-        <div class="loading-bar"></div>
-        <div class="loading-bar"></div>
-        <div class="loading-bar"></div>
-        <div class="loading-bar"></div>
-      </div>
-    </div>
-    <header class="">
-      <div class="navbar container">
-        <a href="../index.html"
-          ><img class="logo" src="../images/logo.png" alt=""
-        /></a>
-        <ul class="nav-links">
-          <li class="nav-li relative group duration-[1s] text-[19px]">
-            <a href="../index.html ">Bosh sahifa</a>
-            <span
-              class="inline-block absolute bg-white left-[0] top-[25px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-            ></span>
-          </li>
-          <li class="nav-li relative group duration-[1s] text-[19px]">
-            <a href="../pages/kurs.html">Kurslar</a>
-            <span
-              class="inline-block absolute bg-white left-[0] top-[25px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-            ></span>
-          </li>
-          <li class="nav-li relative group duration-[1s] text-[19px]">
-            <a href="../pages/kurs3.html">Narxlar</a>
-            <span
-              class="inline-block absolute bg-white left-[0] top-[25px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-            ></span>
-          </li>
-          <li class="nav-li relative group duration-[1s] text-[19px]">
-            <a href="../pages/kurs2.html">Turlar</a>
-            <span
-              class="inline-block absolute bg-white left-[0] top-[25px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-            ></span>
-          </li>
-        </ul>
+    <div class="load"><i></i><i></i><i></i><i></i></div>
 
-        <div class="icons">
+    <header class="site-header">
+      <div class="container nav">
+        <a href="../index.html"
+          ><img class="logo" src="../images/logo.png" alt="Bilimlab"
+        /></a>
+        <nav class="nav-links">
+          <a href="../index.html">Bosh sahifa</a
+          ><a href="../pages/kurs.html">Kurslar</a
+          ><a href="../pages/kurs3.html" aria-current="page">Narxlar</a
+          ><a href="../pages/kurs2.html">Turlar</a>
+        </nav>
+        <div class="flex items-center gap-3">
           <img
-            class="icon max-[487px]:hidden"
+            class="head-icon w-[40px]"
             src="../images/iconheeader.png"
             alt=""
           />
-
-          <!-- Modal toggle -->
           <button
-            data-modal-target="authentication-modal"
-            data-modal-toggle="authentication-modal"
-            class="text-white cursor-pointer max-[487px]:hidden button-head bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none"
+            class="btn head-cta text-sm"
             type="button"
+            popovertarget="signup"
           >
             Bepul boshlash
           </button>
-
-          <!-- Main modal -->
-          <div
-            id="authentication-modal"
-            tabindex="-1"
-            aria-hidden="true"
-            class="hidden overflow-y-auto overflow-x-hidden fixed top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full"
-          >
-            <div class="relative w-full max-w-[400px] max-h-full">
-              <!-- Modal content -->
-              <div
-                class="relative form bg-[#1B2135] max-w-[400px] w-full text-white border border-white-800 p-5 rounded-[30px]"
-              >
-                <!-- Modal header -->
-                <div class="flex items-center justify-between pb-4 md:pb-5">
-                  <h2 class="font-bold text-[25px]">KURSGA YOZILISH</h2>
-                  <button
-                    type="button"
-                    class="text-body p-3 hover:bg-neutral-tertiary hover:text-heading rounded-base text-sm w-9 h-9 ms-auto inline-flex justify-center items-center"
-                    data-modal-hide="authentication-modal"
-                  >
-                    <svg
-                      class="w-5 h-5"
-                      aria-hidden="true"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M6 18 17.94 6M18 18 6.06 6"
-                      />
-                    </svg>
-                    <span class="sr-only">Close modal</span>
-                  </button>
-                </div>
-                <!-- Modal body -->
-                <form action="">
-                  <p class="text-[#A7AFC6]">
-                    Ma'lumotlaringizni qoldiring, biz sizga 15 daqiqada aloqaga
-                    chiqamiz
-                  </p>
-                  <p class="text-[#A7AFC6]" style="margin-top: 20px">Email</p>
-                  <input
-                    type="email"
-                    placeholder="Email"
-                    class="bg-[#10131C] text-[#6B739180] rounded-[16px]"
-                    style="padding: 10px 10px; width: 100%"
-                  />
-                  <p class="mt-2 text-[#A7AFC6]" style="margin-top: 20px">
-                    Ismingiz
-                  </p>
-                  <input
-                    type="text"
-                    placeholder="Masalan: Jasur"
-                    class="bg-[#10131C] text-[#6B739180] rounded-[16px]"
-                    style="padding: 10px 10px; width: 100%"
-                  />
-                  <p class="mt-2 text-[#A7AFC6]" style="margin-top: 20px">
-                    Telefon raqami
-                  </p>
-                  <input
-                    type="text"
-                    placeholder="+998 90 123 45 67"
-                    class="bg-[#10131C] text-[#6B739180] rounded-[16px]"
-                    style="padding: 10px 10px; width: 100%"
-                  />
-                  <a href="../pages/kurs2.html">
-                    <button
-                      class="bg-transparent button-main w-full"
-                      style="
-                        margin-top: 30px;
-                        padding: 10px 0;
-                        border-radius: 10px;
-                      "
-                    >
-                      Yuborish
-                    </button>
-                  </a>
-                </form>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- drawer init and toggle -->
-        <div class="text-center hidden open">
           <button
-            class="inline-flex items-center justify-center text-white bg-brand"
+            class="menu-btn"
             type="button"
-            data-drawer-target="drawer-disable-body-scrolling"
-            data-drawer-show="drawer-disable-body-scrolling"
-            data-drawer-body-scrolling="false"
-            aria-controls="drawer-disable-body-scrolling"
+            popovertarget="menu"
+            aria-label="Menyu"
           >
             <img src="../images/menu.png" alt="" />
           </button>
         </div>
-
-        <!-- drawer component -->
-        <div
-          id="drawer-disable-body-scrolling"
-          class="fixed drawer-right top-0 left-0 pt-5 pl-3 z-40 h-screen overflow-y-auto transition-transform -translate-x-full text-white w-80"
-          tabindex="-1"
-          aria-labelledby="drawer-disable-body-scrolling-label"
-        >
-          <div class="pt-4 flex items-center">
-            <button
-              type="button"
-              data-drawer-hide="drawer-disable-body-scrolling"
-              aria-controls="drawer-disable-body-scrolling"
-              class="text-body bg-transparent hover:text-heading hover:bg-neutral-tertiary rounded-base w-9 h-9 absolute top-2.5 end-2.5 flex items-center justify-center"
-            >
-              <svg
-                class="w-5 h-5"
-                aria-hidden="true"
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                fill="none"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M6 18 17.94 6M18 18 6.06 6"
-                />
-              </svg>
-              <span class="sr-only">Close menu</span>
-            </button>
-          </div>
-          <div class="py-5 overflow-y-auto" style="padding: 20px !important">
-            <img class="max-w-[100px] w-full" src="../images/logo.png" alt="" />
-            <ul
-              class="text-center space-y-2 mx-auto flex flex-col p-5 font-medium"
-              style="margin-top: 20px"
-            >
-              <li
-                class="relative text-[20px] group nav-li duration-[0.4s] max-w-[111px]"
-                style="margin-top: 10px"
-              >
-                <a href="../index.html">Bosh sahifa</a>
-                <span
-                  class="inline-block absolute bg-white left-[0] top-[25px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-                ></span>
-              </li>
-              <li
-                class="relative text-[20px] group nav-li duration-[1s] max-w-[63px]"
-                style="margin-top: 10px"
-              >
-                <a href="../pages/kurs.html">Kurslar</a>
-                <span
-                  class="inline-block absolute bg-white left-[0] top-[24px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-                ></span>
-              </li>
-              <li
-                class="relative text-[20px] group nav-li duration-[1s] max-w-[62px]"
-                style="margin-top: 10px"
-              >
-                <a href="../pages/kurs3.html">Narxlar</a>
-                <span
-                  class="inline-block absolute bg-white left-[0] top-[24px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-                ></span>
-              </li>
-              <li
-                class="relative text-[20px] group nav-li duration-[1s] max-w-[55px]"
-                style="margin-top: 10px"
-              >
-                <a href="../pages/kurs2.html">Turlar</a>
-                <span
-                  class="inline-block absolute bg-white left-[0] top-[27px] h-[2px] w-[0] duration-[1s] group-hover:w-full"
-                ></span>
-              </li>
-            </ul>
-          </div>
-        </div>
       </div>
     </header>
+
+    <div class="drawer" id="menu" popover>
+      <button
+        class="close"
+        type="button"
+        popovertarget="menu"
+        popovertargetaction="hide"
+        aria-label="Yopish"
+      >
+        ×
+      </button>
+      <img class="w-[100px] mb-6" src="../images/logo.png" alt="Bilimlab" />
+      <nav>
+        <a href="../index.html">Bosh sahifa</a
+        ><a href="../pages/kurs.html">Kurslar</a
+        ><a href="../pages/kurs3.html" aria-current="page">Narxlar</a
+        ><a href="../pages/kurs2.html">Turlar</a>
+      </nav>
+      <button class="btn mt-4" type="button" popovertarget="signup">
+        Bepul boshlash
+      </button>
+    </div>
+
+    <div class="modal" id="signup" popover>
+      <button
+        class="close"
+        type="button"
+        popovertarget="signup"
+        popovertargetaction="hide"
+        aria-label="Yopish"
+      >
+        ×
+      </button>
+      <h2 class="text-[24px] mb-3">KURSGA YOZILISH</h2>
+      <p>
+        Ma'lumotlaringizni qoldiring, biz sizga 15 daqiqada aloqaga chiqamiz.
+      </p>
+      <form action="../pages/kurs2.html">
+        <label class="field"
+          >Email<input
+            type="email"
+            placeholder="Email"
+            autocomplete="email"
+            required
+        /></label>
+        <label class="field"
+          >Ismingiz<input
+            type="text"
+            placeholder="Masalan: Jasur"
+            autocomplete="name"
+            required
+        /></label>
+        <label class="field"
+          >Telefon raqami<input
+            type="tel"
+            placeholder="+998 90 123 45 67"
+            autocomplete="tel"
+            pattern="\+998[ 0-9]{9,13}"
+            title="+998 90 123 45 67"
+            required
+        /></label>
+        <button class="btn submit-btn" type="submit">Yuborish</button>
+      </form>
+    </div>
+
     <main>
-      <section class="bg-[#101421]" style="padding: 20px 0">
+      <section class="section">
         <div class="container">
-          <h3 class="text-[#6B7391]">
-            Bosh sahifa / <span class="text-[#F2F4FA]">Kurslar</span>
-          </h3>
-          <div class="copy flex items-center gap-[16px]">
-            <h1 class="text-[64px] text-[white] font-bold">BARCHA KURSLAR</h1>
-            <button
-              class="rounded-[9999px] bg-[#7C5CFF33] text-[#A78BFF]"
-              style="padding: 6px 16px; border: 1px solid #7c5cff4d"
-            >
-              48 ta kurs
-            </button>
-          </div>
-          <p class="text-[#A7AFC6]">
-            O'zingizga mos yo'nalish, daraja va formatni tanlang.
+          <p class="text-[#6B7391]">
+            <a href="../index.html">Bosh sahifa</a> /
+            <span class="text-white">Kurslar</span>
           </p>
-
-          <button
-            class="max-[800px]:w-[700px] max-[750px]:w-[650px] max-[680px]:w-[600px] max-[690px]:w-[560px] max-[620px]:w-[530px] max-[580px]:w-[500px] max-[550px]:w-[430px] max-[480px]:w-[350px] max-[420px]:w-[300px] flex items-center gap-[10px] rounded-[12px] bg-[#101525] text-[#6B7391] justify-between w-[768px]"
-            style="border: 1px solid #ffffff1a; padding: 10px; margin: 20px 0"
-          >
-            <span class="flex items-center gap-[5px]">
-              <img
-                class="w-[18px]"
-                style="margin-top: 5px"
-                src="../images/kurs3icon.png"
-                alt=""
-              />Kurs yoki mentor qidirish...
-            </span>
-            <img class="w-[41px]" src="../images/kurs3icon2.png" alt="" />
-          </button>
-          <div class="flex justify-between gap-[10px] kurs3">
-            <div
-              class="bg-[#101525] max-w-[348px] max-h-[500px]"
-              style="
-                border-radius: 12px;
-                padding-bottom: 20px;
-                border: 1.5px solid #ffffff0d;
-                margin-top: 20px;
-                margin-right: auto;
-                margin-left: auto;
-              "
+          <div class="flex flex-wrap items-center gap-4 my-3">
+            <h1 class="text-[clamp(34px,5vw,64px)]">BARCHA KURSLAR</h1>
+            <span
+              class="rounded-full bg-[#7C5CFF33] text-[#A78BFF] border border-[#7c5cff4d] px-4 py-1"
+              >48 ta kurs</span
             >
-              <div class="">
-                <div
-                  class="flex items-center justify-between"
-                  style="
-                    padding: 25px 15px;
-                    border-bottom: 1.5px solid #ffffff0d;
-                  "
+          </div>
+          <p>O'zingizga mos yo'nalish, daraja va formatni tanlang.</p>
+          <label
+            class="flex items-center gap-3 max-w-[768px] rounded-[12px] bg-[#101525] border border-white/10 px-4 py-2 my-6"
+          >
+            <img class="w-[18px]" src="../images/kurs3icon.png" alt="" />
+            <input
+              type="search"
+              class="grow min-w-0 bg-transparent py-2 text-white outline-none"
+              placeholder="Kurs yoki mentor qidirish..."
+            />
+            <img class="w-[41px]" src="../images/kurs3icon2.png" alt="" />
+          </label>
+          <div class="grid items-start gap-6 lg:grid-cols-[300px_1fr]">
+            <form class="card !rounded-[12px]">
+              <div
+                class="flex justify-between items-center p-5 border-b border-white/10"
+              >
+                <h3>Filtrlar</h3>
+                <button
+                  type="reset"
+                  class="cursor-pointer text-[#6B7391] hover:text-white"
                 >
-                  <h3 class="font-bold text-white">Filtrlar</h3>
-                  <h3 class="text-[#6B7391]">Tozalash</h3>
+                  Tozalash
+                </button>
+              </div>
+              <div class="p-5">
+                <p class="text-[#6B7391]">Yo'nalish</p>
+                <label class="flex items-center gap-3 mt-3 cursor-pointer"
+                  ><input
+                    type="checkbox"
+                    class="w-[20px] h-[20px] accent-[#7C5CFF]"
+                  />Dizayn</label
+                ><label class="flex items-center gap-3 mt-3 cursor-pointer"
+                  ><input
+                    type="checkbox"
+                    class="w-[20px] h-[20px] accent-[#7C5CFF]"
+                  />Dasturlash</label
+                ><label class="flex items-center gap-3 mt-3 cursor-pointer"
+                  ><input
+                    type="checkbox"
+                    class="w-[20px] h-[20px] accent-[#7C5CFF]"
+                  />Data Science</label
+                >
+                <p class="text-[#6B7391] mt-6">Narx (ming so'm)</p>
+                <div class="range-box"><div class="price-slider"></div></div>
+                <div class="range-input">
+                  <input
+                    type="range"
+                    min="0"
+                    max="3000"
+                    step="10"
+                    value="500"
+                    aria-label="Eng past narx"
+                  />
+                  <input
+                    type="range"
+                    min="0"
+                    max="3000"
+                    step="10"
+                    value="2500"
+                    aria-label="Eng yuqori narx"
+                  />
                 </div>
-                <div class="" style="padding: 15px">
-                  <p class="text-[#6B7391]">Yo'nalish</p>
-                  <div
-                    class="flex items-center gap-[10px]"
-                    style="margin-top: 10px"
-                  >
-                    <input
-                      type="checkbox"
-                      class="bg-[#1C1F29] w-[20px] h-[20px]"
-                      style="border: 1px solid #ffffff1a; border-radius: 4px"
-                    />
-                    <p class="text-[#A7AFC6]">Dizayn</p>
-                  </div>
-                  <div
-                    class="flex items-center gap-[10px]"
-                    style="margin-top: 10px"
-                  >
-                    <input
-                      type="checkbox"
-                      class="bg-[#1C1F29] w-[20px] h-[20px]"
-                      style="border: 1px solid #ffffff1a; border-radius: 4px"
-                    />
-                    <p class="text-[#A7AFC6]">Dasturlash</p>
-                  </div>
-                  <div
-                    class="flex items-center gap-[10px]"
-                    style="margin-top: 10px; margin-bottom: 10px"
-                  >
-                    <input
-                      type="checkbox"
-                      class="bg-[#1C1F29] w-[20px] h-[20px]"
-                      style="border: 1px solid #ffffff1a; border-radius: 4px"
-                    />
-                    <p class="text-[#A7AFC6]">Data Science</p>
-                  </div>
-                  <p class="text-[#6B7391]">Daraja</p>
-                  <div class="main">
-                    <div class="custom-wrapper">
-                      <div class="header"></div>
-                      <div class="price-input-container">
-                        <div class="price-input">
-                          <div class="price-field">
-                            <input
-                              type="number"
-                              class="min-input"
-                              value="2500"
-                            />
-                          </div>
-                          <div class="price-field">
-                            <input
-                              type="number"
-                              class="max-input"
-                              value="8500"
-                            />
-                          </div>
-                        </div>
-                        <div class="slider">
-                          <div class="price-slider"></div>
-                        </div>
-                      </div>
-
-                      <!-- Slider -->
-                      <div class="range-input">
-                        <input
-                          type="range"
-                          class="min-range"
-                          min="0"
-                          max="10000"
-                          value="2500"
-                          step="1"
-                        />
-                        <input
-                          type="range"
-                          class="max-range"
-                          min="0"
-                          max="10000"
-                          value="8500"
-                          step="1"
-                        />
-                      </div>
-                    </div>
-                  </div>
+                <div class="price-input flex gap-3 pt-3">
+                  <input
+                    type="number"
+                    min="0"
+                    max="3000"
+                    value="500"
+                    aria-label="Eng past narx"
+                  />
+                  <input
+                    type="number"
+                    min="0"
+                    max="3000"
+                    value="2500"
+                    aria-label="Eng yuqori narx"
+                  />
                 </div>
               </div>
-            </div>
-
-            <div class="">
-              <div
-                class="flex items-center max-w-[808px]"
-                style="margin-top: 20px; margin-right: auto; margin-left: auto"
-              >
+            </form>
+            <div class="grid gap-6">
+              <article class="card lift overflow-hidden flex">
                 <img
-                  class="max-[850px]:hidden h-[442px]"
-                  style="
-                    border-top-left-radius: 20px;
-                    border-bottom-left-radius: 20px;
-                  "
+                  class="hidden xl:block w-[300px] object-cover"
                   src="../images/kurs3card1.png"
                   alt=""
                 />
-                <div
-                  class="bg-[#141927]"
-                  style="
-                    padding: 32px;
-                    border-top-right-radius: 20px;
-                    border-bottom-right-radius: 20px;
-                  "
-                >
-                  <div class="flex items-center gap-[16px]">
-                    <p
-                      class="text-[#4EF2C3] font-bold flex items-center gap-[5px]"
-                    >
-                      <img
+                <div class="grow p-6 sm:p-8">
+                  <p class="flex items-center gap-4">
+                    <span
+                      class="flex items-center gap-1 text-[#4EF2C3] font-bold"
+                      ><img
                         class="w-[20px]"
                         src="../images/kurs3cardicon.png"
-                        alt=""
-                      />4.9
-                    </p>
-                    <p class="text-[#6B7391] text-[14px]">• 1,200+ o'quvchi</p>
-                  </div>
-                  <h2
-                    class="text-white font-bold text-[24px]"
-                    style="margin: 30px 0"
-                  >
+                        alt="Reyting"
+                      />4.9</span
+                    ><span class="text-[#6B7391] text-[14px]"
+                      >• 1,200+ o'quvchi</span
+                    >
+                  </p>
+                  <h2 class="text-[24px] my-5">
                     Grafik dizayn: Figma'dan brendinggacha
                   </h2>
                   <div
-                    class="nom2 grid grid-cols-3 gap-[5px]"
-                    style="
-                      padding-bottom: 20px;
-                      border-bottom: 1px solid #ffffff0d;
-                    "
+                    class="flex flex-wrap gap-x-6 gap-y-2 pb-5 border-b border-white/10"
                   >
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[20px] nom"
+                    <span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">24 dars</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />24 dars</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon2.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">8 amaliyot</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />8 amaliyot</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon3.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">3 oy</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />3 oy</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon4.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">Sertifikat</p>
-                    </div>
+                      />Sertifikat</span
+                    >
                   </div>
-                  <div class="">
-                    <div class="">
-                      <h3
-                        class="text-[20px] text-white font-bold"
-                        style="margin-top: 20px"
-                      >
-                        990 000 so'm
-                      </h3>
-                      <p class="text-[#A7AFC6]">1 650 000 so'm</p>
-                      <hr
-                        class="w-[115px] text-[#6B7391]"
-                        style="margin-top: -12px"
-                      />
-                      <button
-                        class="bg-[#1B2135] text-[white] rounded-[10px]"
-                        style="
-                          padding: 10px 24px;
-                          border: 1px solid #ffffff1a;
-                          margin-top: 30px;
-                          margin-right: 20px;
-                        "
-                      >
-                        Dasturga qarash
-                      </button>
-                      <a href="../pages/kurs2.html">
-                        <button
-                          class="bg-[#CABEFF] text-[#2A0088] rounded-[10px]"
-                          style="
-                            padding: 10px 24px;
-                            border: 1px solid #ffffff1a;
-                            margin-top: 30px;
-                          "
-                        >
-                          Batafsil
-                        </button></a
-                      >
-                    </div>
+                  <p class="mt-5">
+                    <b class="text-white text-[22px] mr-3">990 000 so'm</b
+                    ><s>1 650 000 so'm</s>
+                  </p>
+                  <div class="flex flex-wrap gap-4 mt-6">
+                    <a class="btn btn-ghost" href="reja.html">Dasturga qarash</a
+                    ><a class="btn" href="kurs2.html">Batafsil</a>
                   </div>
                 </div>
-              </div>
-              <div
-                class="flex items-center max-w-[808px]"
-                style="margin-top: 20px; margin-right: auto; margin-left: auto"
-              >
+              </article>
+              <article class="card lift overflow-hidden flex">
                 <img
-                  class="max-[850px]:hidden h-[442px] max-w-[370px] object-cover"
-                  style="
-                    border-top-left-radius: 20px;
-                    border-bottom-left-radius: 20px;
-                  "
+                  class="hidden xl:block w-[300px] object-cover"
                   src="../images/kurs3card3.png"
                   alt=""
                 />
-                <div
-                  class="bg-[#141927]"
-                  style="
-                    padding: 32px;
-                    border-top-right-radius: 20px;
-                    border-bottom-right-radius: 20px;
-                  "
-                >
-                  <div class="flex items-center gap-[16px]">
-                    <p
-                      class="text-[#4EF2C3] font-bold flex items-center gap-[5px]"
-                    >
-                      <img
+                <div class="grow p-6 sm:p-8">
+                  <p class="flex items-center gap-4">
+                    <span
+                      class="flex items-center gap-1 text-[#4EF2C3] font-bold"
+                      ><img
                         class="w-[20px]"
                         src="../images/kurs3cardicon.png"
-                        alt=""
-                      />4.7
-                    </p>
-                    <p class="text-[#6B7391] text-[14px]">• 1,500+ o'quvchi</p>
-                  </div>
-                  <h2
-                    class="text-white font-bold text-[24px]"
-                    style="margin: 30px 0"
-                  >
+                        alt="Reyting"
+                      />4.7</span
+                    ><span class="text-[#6B7391] text-[14px]"
+                      >• 1,500+ o'quvchi</span
+                    >
+                  </p>
+                  <h2 class="text-[24px] my-5">
                     Data Science: Python bilan tahlil qilish
                   </h2>
                   <div
-                    class="nom2 grid grid-cols-3 gap-[5px]"
-                    style="
-                      padding-bottom: 20px;
-                      border-bottom: 1px solid #ffffff0d;
-                    "
+                    class="flex flex-wrap gap-x-6 gap-y-2 pb-5 border-b border-white/10"
                   >
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[20px] nom"
+                    <span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">16 dars</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />16 dars</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon2.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">4 amaliyot</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />4 amaliyot</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon3.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">6 oy</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />6 oy</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon4.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">Sertifikat</p>
-                    </div>
+                      />Sertifikat</span
+                    >
                   </div>
-                  <div class="">
-                    <div class="">
-                      <h3
-                        class="text-[20px] text-white font-bold"
-                        style="margin-top: 20px"
-                      >
-                        1 200 000 so'm
-                      </h3>
-                      <p class="text-[#A7AFC6]">1 950 000 so'm</p>
-                      <hr
-                        class="w-[115px] text-[#6B7391]"
-                        style="margin-top: -12px"
-                      />
-                      <button
-                        class="bg-[#1B2135] text-[white] rounded-[10px]"
-                        style="
-                          padding: 10px 24px;
-                          border: 1px solid #ffffff1a;
-                          margin-top: 30px;
-                          margin-right: 20px;
-                        "
-                      >
-                        Dasturga qarash
-                      </button>
-                      <a href="../pages/kurs2.html">
-                        <button
-                          class="bg-[#CABEFF] text-[#2A0088] rounded-[10px]"
-                          style="
-                            padding: 10px 24px;
-                            border: 1px solid #ffffff1a;
-                            margin-top: 30px;
-                          "
-                        >
-                          Batafsil
-                        </button>
-                      </a>
-                    </div>
+                  <p class="mt-5">
+                    <b class="text-white text-[22px] mr-3">1 200 000 so'm</b
+                    ><s>1 950 000 so'm</s>
+                  </p>
+                  <div class="flex flex-wrap gap-4 mt-6">
+                    <a class="btn btn-ghost" href="reja.html">Dasturga qarash</a
+                    ><a class="btn" href="kurs2.html">Batafsil</a>
                   </div>
                 </div>
-              </div>
-              <div
-                class="flex items-center max-w-[808px]"
-                style="margin-top: 20px; margin-right: auto; margin-left: auto"
-              >
+              </article>
+              <article class="card lift overflow-hidden flex">
                 <img
-                  class="max-[850px]:hidden h-[442px] max-w-[370px] object-cover"
-                  style="
-                    border-top-left-radius: 20px;
-                    border-bottom-left-radius: 20px;
-                  "
+                  class="hidden xl:block w-[300px] object-cover"
                   src="../images/kurs3card2.png"
                   alt=""
                 />
-                <div
-                  class="bg-[#141927]"
-                  style="
-                    padding: 32px;
-                    border-top-right-radius: 20px;
-                    border-bottom-right-radius: 20px;
-                  "
-                >
-                  <div class="flex items-center gap-[16px]">
-                    <p
-                      class="text-[#4EF2C3] font-bold flex items-center gap-[5px]"
-                    >
-                      <img
+                <div class="grow p-6 sm:p-8">
+                  <p class="flex items-center gap-4">
+                    <span
+                      class="flex items-center gap-1 text-[#4EF2C3] font-bold"
+                      ><img
                         class="w-[20px]"
                         src="../images/kurs3cardicon.png"
-                        alt=""
-                      />5.0
-                    </p>
-                    <p class="text-[#6B7391] text-[14px]">• 850+ o'quvchi</p>
-                  </div>
-                  <h2
-                    class="text-white font-bold text-[24px]"
-                    style="margin: 30px 0"
-                  >
+                        alt="Reyting"
+                      />5.0</span
+                    ><span class="text-[#6B7391] text-[14px]"
+                      >• 850+ o'quvchi</span
+                    >
+                  </p>
+                  <h2 class="text-[24px] my-5">
                     Frontend: React.js va Next.js mukammal o'rganish
                   </h2>
                   <div
-                    class="nom2 grid grid-cols-3 gap-[5px]"
-                    style="
-                      padding-bottom: 20px;
-                      border-bottom: 1px solid #ffffff0d;
-                    "
+                    class="flex flex-wrap gap-x-6 gap-y-2 pb-5 border-b border-white/10"
                   >
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[20px] nom"
+                    <span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">32 dars</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />32 dars</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon2.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">12 amaliyot</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />12 amaliyot</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon3.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">4 oy</p>
-                    </div>
-                    <div
-                      class="flex items-center gap-[10px]"
-                      style="margin-top: 5px"
-                    >
-                      <img
-                        class="w-[15px] nom2"
+                      />4 oy</span
+                    ><span class="flex items-center gap-2"
+                      ><img
+                        class="w-[18px]"
                         src="../images/card3icon4.png"
                         alt=""
-                      />
-                      <p class="text-[#A7AFC6]">Sertifikat</p>
-                    </div>
+                      />Sertifikat</span
+                    >
                   </div>
-                  <div class="">
-                    <div class="">
-                      <h3
-                        class="text-[20px] text-white font-bold"
-                        style="margin-top: 20px"
-                      >
-                        1 990 000 so'm
-                      </h3>
-                      <p class="text-[#A7AFC6]">2 250 000 so'm</p>
-                      <hr
-                        class="w-[115px] text-[#6B7391]"
-                        style="margin-top: -12px"
-                      />
-                      <button
-                        class="bg-[#1B2135] text-[white] rounded-[10px]"
-                        style="
-                          padding: 10px 24px;
-                          border: 1px solid #ffffff1a;
-                          margin-top: 30px;
-                          margin-right: 20px;
-                        "
-                      >
-                        Dasturga qarash
-                      </button>
-                      <a href="../pages/kurs2.html">
-                        <button
-                          class="bg-[#CABEFF] text-[#2A0088] rounded-[10px]"
-                          style="
-                            padding: 10px 24px;
-                            border: 1px solid #ffffff1a;
-                            margin-top: 30px;
-                          "
-                        >
-                          Batafsil
-                        </button>
-                      </a>
-                    </div>
+                  <p class="mt-5">
+                    <b class="text-white text-[22px] mr-3">1 990 000 so'm</b
+                    ><s>2 250 000 so'm</s>
+                  </p>
+                  <div class="flex flex-wrap gap-4 mt-6">
+                    <a class="btn btn-ghost" href="reja.html">Dasturga qarash</a
+                    ><a class="btn" href="kurs2.html">Batafsil</a>
                   </div>
                 </div>
-              </div>
+              </article>
             </div>
           </div>
         </div>
       </section>
     </main>
-    <footer class="bg-[#0B0E17]" style="padding-top: 50px">
-      <div class="container oyoq grid grid-cols-4 gap-[100px]">
+
+    <footer class="border-t border-white/10 pt-14 pb-10">
+      <div class="container grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
         <div class="max-w-[293px]">
           <img
             class="max-w-[200px] w-full"
-            style="margin-right: auto; margin-left: auto"
             src="../images/logoblack.png"
-            alt=""
+            alt="Bilimlab"
           />
-          <p class="text-[#A7AFC6]" style="margin: 15px">
+          <p class="my-4">
             Markaziy Osiyodagi eng zamonaviy onlayn ta'lim platformasi.
           </p>
-          <div
-            class="flex items-center gap-2"
-            style="margin-right: auto; margin-left: auto"
-          >
-            <img
+          <div class="flex gap-4">
+            <img class="w-[50px]" src="../images/foot1.png" alt="" /><img
               class="w-[50px]"
-              style="margin-right: auto; margin-left: auto"
-              src="../images/foot1.png"
-              alt=""
-            />
-            <img
-              class="w-[50px]"
-              style="margin-right: auto; margin-left: auto"
               src="../images/foot2.png"
               alt=""
-            />
-            <img
-              class="w-[50px]"
-              style="margin-right: auto; margin-left: auto"
-              src="../images/foot3.png"
-              alt=""
-            />
+            /><img class="w-[50px]" src="../images/foot3.png" alt="" />
           </div>
         </div>
-        <div class="">
-          <ul>
-            <p class="text-white font-bold">Platforma</p>
-            <li class="text-[#A7AFC6] cursor-pointer">Kurslar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Mentorlar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Sertifikatlar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Hamkorlik</li>
+        <div>
+          <p class="text-white font-bold mb-3">Platforma</p>
+          <ul class="space-y-2">
+            <li>
+              <a class="hover:text-white" href="../pages/kurs3.html">Kurslar</a>
+            </li>
+            <li>
+              <a class="hover:text-white" href="../index.html#mentorlar"
+                >Mentorlar</a
+              >
+            </li>
+            <li>Sertifikatlar</li>
+            <li>
+              <a class="hover:text-white" href="../pages/kurs.html#matbuot"
+                >Hamkorlik</a
+              >
+            </li>
           </ul>
         </div>
-        <div class="">
-          <ul>
-            <p class="text-white font-bold">Yordam</p>
-            <li class="text-[#A7AFC6] cursor-pointer">Bog'lanish</li>
-            <li class="text-[#A7AFC6] cursor-pointer">FAQ</li>
-            <li class="text-[#A7AFC6] cursor-pointer">To'lovlar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Shartlar</li>
+        <div>
+          <p class="text-white font-bold mb-3">Yordam</p>
+          <ul class="space-y-2">
+            <li>
+              <a class="hover:text-white" href="../pages/form.html"
+                >Bog'lanish</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-white" href="../pages/kurs2.html#faq">FAQ</a>
+            </li>
+            <li>To'lovlar</li>
+            <li>Shartlar</li>
           </ul>
         </div>
-        <div class="">
-          <ul>
-            <p class="text-white font-bold">Kompaniya</p>
-            <li class="text-[#A7AFC6] cursor-pointer">Biz haqimizda</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Vakansiyalar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Kurslar</li>
-            <li class="text-[#A7AFC6] cursor-pointer">Maxfiylik siyosati</li>
+        <div>
+          <p class="text-white font-bold mb-3">Kompaniya</p>
+          <ul class="space-y-2">
+            <li>
+              <a class="hover:text-white" href="../pages/kurs.html"
+                >Biz haqimizda</a
+              >
+            </li>
+            <li>Vakansiyalar</li>
+            <li>Blog</li>
+            <li>Maxfiylik siyosati</li>
           </ul>
         </div>
       </div>
     </footer>
     <script src="https://cdn.jotfor.ms/agent/embedjs/01a03502b8f07000887d6898530235c4eb8f/embed.js"></script>
     <script src="../js/script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
-
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.4/jquery.min.js"
-      integrity="sha512-pumBsjNRGGqkPzKHndZMaAG+bir374sORyzM3uulLV14lN5LyykqNk8eEeUlUkB3U0M4FApyaHraT65ihJhDpQ=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    ></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
-      integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    ></script>
-    <script>
-      $(".owl-carousel").owlCarousel({
-        loop: true,
-        margin: 10,
-        nav: true,
-        responsive: {
-          0: {
-            items: 1,
-          },
-          600: {
-            items: 2,
-          },
-          1000: {
-            items: 3,
-          },
-        },
-      });
-    </script>
   </body>
 </html>

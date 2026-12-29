@@ -1,93 +1,116 @@
-// Script.js
-const rangevalue = document.querySelector(".slider .price-slider");
-const rangeInputvalue = document.querySelectorAll(".range-input input");
+// Bilimlab - faqat JS'siz qilib bo'lmaydigan qismlar
 
-// Set the price gap
-let priceGap = 500;
+// 1. Narx filtri (kurs3.html)
+(function () {
+  const fill = document.querySelector(".price-slider");
+  if (!fill) return;
 
-// Adding event listeners to price input elements
-const priceInputvalue = document.querySelectorAll(".price-input input");
-for (let i = 0; i < priceInputvalue.length; i++) {
-    priceInputvalue[i].addEventListener("input", e => {
+  const [minRange, maxRange] = document.querySelectorAll(".range-input input");
+  const [minInput, maxInput] = document.querySelectorAll(".price-input input");
+  const GAP = 100;
+  const LIMIT = Number(maxRange.max);
 
-        // Parse min and max values of the range input
-        let minp = parseInt(priceInputvalue[0].value);
-        let maxp = parseInt(priceInputvalue[1].value);
-        let diff = maxp - minp
+  function draw() {
+    fill.style.left = (minRange.value / LIMIT) * 100 + "%";
+    fill.style.right = 100 - (maxRange.value / LIMIT) * 100 + "%";
+  }
 
-        if (minp < 0) {
-            alert("minimum price cannot be less than 0");
-            priceInputvalue[0].value = 0;
-            minp = 0;
-        }
+  function set(min, max) {
+    minRange.value = minInput.value = min;
+    maxRange.value = maxInput.value = max;
+    draw();
+  }
 
-        // Validate the input values
-        if (maxp > 10000) {
-            alert("maximum price cannot be greater than 10000");
-            priceInputvalue[1].value = 10000;
-            maxp = 10000;
-        }
+  minRange.addEventListener("input", () => {
+    const max = Number(maxRange.value);
+    set(Math.min(Number(minRange.value), max - GAP), max);
+  });
 
-        if (minp > maxp - priceGap) {
-            priceInputvalue[0].value = maxp - priceGap;
-            minp = maxp - priceGap;
+  maxRange.addEventListener("input", () => {
+    const min = Number(minRange.value);
+    set(min, Math.max(Number(maxRange.value), min + GAP));
+  });
 
-            if (minp < 0) {
-                priceInputvalue[0].value = 0;
-                minp = 0;
-            }
-        }
+  // "change" - yozib bo'lgandan keyin tekshiriladi, yozayotganda xalaqit bermaydi
+  minInput.addEventListener("change", () => {
+    const max = Number(maxRange.value);
+    set(Math.max(0, Math.min(Number(minInput.value) || 0, max - GAP)), max);
+  });
 
-        // Check if the price gap is met and max price is within the range
-        if (diff >= priceGap && maxp <= rangeInputvalue[1].max) {
-            if (e.target.className === "min-input") {
-                rangeInputvalue[0].value = minp;
-                let value1 = rangeInputvalue[0].max;
-                rangevalue.style.left = `${(minp / value1) * 100}%`;
-            }
-            else {
-                rangeInputvalue[1].value = maxp;
-                let value2 = rangeInputvalue[1].max;
-                rangevalue.style.right = `${100 - (maxp / value2) * 100}%`;
-            }
-        }
-    });
+  maxInput.addEventListener("change", () => {
+    const min = Number(minRange.value);
+    set(
+      min,
+      Math.min(LIMIT, Math.max(Number(maxInput.value) || LIMIT, min + GAP)),
+    );
+  });
 
-    // Add event listeners to range input elements
-    for (let i = 0; i < rangeInputvalue.length; i++) {
-        rangeInputvalue[i].addEventListener("input", e => {
-            let minVal = parseInt(rangeInputvalue[0].value);
-            let maxVal = parseInt(rangeInputvalue[1].value);
+  // "Tozalash" bosilganda
+  minRange.form.addEventListener("reset", () => setTimeout(draw));
+  draw();
+})();
 
-            let diff = maxVal - minVal
-            
-            // Check if the price gap is exceeded
-            if (diff < priceGap) {
-            
-                // Check if the input is the min range input
-                if (e.target.className === "min-range") {
-                    rangeInputvalue[0].value = maxVal - priceGap;
-                }
-                else {
-                    rangeInputvalue[1].value = minVal + priceGap;
-                }
-            }
-            else {
-            
-                // Update price inputs and range progress
-                priceInputvalue[0].value = minVal;
-                priceInputvalue[1].value = maxVal;
-                rangevalue.style.left = `${(minVal / rangeInputvalue[0].max) * 100}%`;
-                rangevalue.style.right = `${100 - (maxVal / rangeInputvalue[1].max) * 100}%`;
-            }
-        });
+// 2. Konsultatsiya formasi (form.html, kurs.html)
+(function () {
+  const form = document.getElementById("leadForm");
+  if (!form) return;
+
+  const field = document.getElementById("phoneField");
+  const phone = document.getElementById("phone");
+  const button = document.getElementById("submitBtn");
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const digits = phone.value.replace(/\D/g, "");
+    if (digits.length !== 12 || !digits.startsWith("998")) {
+      field.classList.add("error");
+      phone.focus();
+      return;
     }
-}
 
+    // Eslatma: hozircha ma'lumot hech qayerga yuborilmaydi (server kerak)
+    button.disabled = true;
+    button.classList.add("success");
+    button.textContent = "✓ Yuborildi";
 
+    setTimeout(() => {
+      button.disabled = false;
+      button.classList.remove("success");
+      button.textContent = "Yuborish";
+      form.reset();
+    }, 2500);
+  });
 
+  phone.addEventListener("input", () => field.classList.remove("error"));
+})();
 
+// 3. Ovozli AI oyna (index.html)
+(function () {
+  const overlay = document.getElementById("aiOverlay");
+  if (!overlay) return;
 
+  const text = document.getElementById("aiText");
+  let audio = null;
 
-document.addEventListener("click", playVoice);
+  function close() {
+    if (audio) audio.pause();
+    overlay.style.opacity = "0";
+    setTimeout(() => (overlay.hidden = true), 500);
+  }
 
+  setTimeout(() => (overlay.hidden = false), 1200);
+
+  overlay.addEventListener("click", () => {
+    if (audio) return close(); // ikkinchi bosishda yopiladi
+
+    text.textContent = "AI gapirmoqda... (yopish uchun bosing)";
+    audio = new Audio("au.mp3");
+    audio.addEventListener("ended", close);
+    audio.play().catch(close); // fayl topilmasa, oyna qotib qolmaydi
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") close();
+  });
+})();
